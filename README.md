@@ -10,6 +10,8 @@
   <a href="https://github.com/cdoyle0012/Vitrail/releases/latest"><b>Download</b></a>
 </p>
 
+![Vitrail in motion](images/vitrail-demo.gif)
+
 ![Vitrail's Start panel over the Windows 11 wallpaper](images/start.png)
 
 Vitrail gives the Windows 11 taskbar, Start, search and system panels a live glass
