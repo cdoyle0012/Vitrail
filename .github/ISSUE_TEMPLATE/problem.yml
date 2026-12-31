@@ -1,0 +1,25 @@
+name: Something is wrong
+description: Report a problem with Vitrail
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see? A photo or video from your phone helps, because glass does not show in screenshots.
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: Result of the check
+      description: |
+        Press Win+R, run `"%LOCALAPPDATA%\Programs\Vitrail\vitrail.exe" --check`, then press Ctrl+C in the window that opens and paste here.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: others
+    attributes:
+      label: Other programs that change the taskbar or windows
+      description: For example StartAllBack, Windhawk, TranslucentTB or a taskbar widget.
